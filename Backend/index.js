@@ -27,6 +27,8 @@ app.get("/", (req, res) => {
   });
 });
 
-app.listen(process.env.port, async () => {
-  console.log(`APP is running ${process.env.port}`);
+const PORT = process.env.PORT || process.env.port || 5000;
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`APP is running on port ${PORT}`);
 });
